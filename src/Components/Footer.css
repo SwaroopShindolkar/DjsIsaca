@@ -1,0 +1,38 @@
+.footer {
+  background: #111;
+  color: #00ff41;
+  text-align: center;
+  padding: 60px;
+  font-family: "Courier New", monospace;
+  border-top: 1px solid #00ff41;
+}
+
+.footer h3 {
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+}
+
+.footer p {
+  margin: 5px 0;
+}
+
+.footer-links {
+  margin: 15px 0;
+}
+
+.footer-links a {
+  color: #00ff41;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-copy {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}

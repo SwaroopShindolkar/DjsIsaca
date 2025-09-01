@@ -1,0 +1,72 @@
+/* Navbar container */
+nav {
+  background-color: #000000; /* black */
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 6px rgba(0, 255, 65, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  font-family: "Courier New", Courier, monospace; /* hacker font */
+}
+
+/* Navbar list */
+nav ul {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 2rem;
+}
+
+/* Logo centered */
+.header-logo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 0.8rem;
+}
+
+/* Logo style */
+.header-logo {
+  object-fit: contain;
+  filter: drop-shadow(0 0 4px #e5ecee); /* subtle green glow */
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+
+/* Navbar links */
+nav ul li a {
+  color: #00ff41; /* neon green */
+  text-decoration: none;
+  font-size: 1.05rem;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+/* Hover effect */
+nav ul li a:hover {
+  color: #ffffff; /* switches to white */
+  background-color: rgba(0, 255, 65, 0.1); /* subtle glow */
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+
+/* Active link (if using NavLink) */
+nav ul li a.active {
+  border-bottom: 2px solid #00ff41;
+  padding-bottom: 3px;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    gap: 1rem;
+    background-color: #0a0a0a;
+    padding: 1rem;
+    border-radius: 6px;
+  }
+}

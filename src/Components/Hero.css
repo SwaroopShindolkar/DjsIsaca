@@ -1,0 +1,41 @@
+/* Hero Section */
+.hero {
+  background: linear-gradient(180deg, #000000, #0a0a0a);
+  color: #00ff41; /* neon green */
+  text-align: center;
+  padding: 6rem 2rem;
+  font-family: "Courier New", Courier, monospace;
+}
+
+/* Title */
+.hero-title {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  text-shadow: 0 0 8px #00ff41;
+}
+
+/* Subtitle */
+.hero-subtitle {
+  font-size: 1.3rem;
+  margin-bottom: 2rem;
+  color: #d1d5db; /* gray for contrast */
+}
+
+/* Button */
+.hero-btn {
+  background: transparent;
+  border: 2px solid #00ff41;
+  color: #00ff41;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.hero-btn:hover {
+  background: #00ff41;
+  color: #000;
+  box-shadow: 0 0 10px #00ff41, 0 0 20px #00ff41;
+}
